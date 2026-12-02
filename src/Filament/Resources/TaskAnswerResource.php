@@ -9,7 +9,7 @@ use Filament\Schemas\Schema;
 use Filament\Resources\Resource;
 use Filament\Tables;
 use Filament\Tables\Table;
-use FilamentTiptapEditor\TiptapEditor;
+use Filament\Forms\Components\RichEditor;
 
 class TaskAnswerResource extends Resource
 {
@@ -32,7 +32,7 @@ class TaskAnswerResource extends Resource
                     ->default(0),
                 Forms\Components\Toggle::make('is_correct')
                     ->required(),
-                TiptapEditor::make('description')
+                RichEditor::make('description')
                     ->columnSpanFull(),
             ]);
     }

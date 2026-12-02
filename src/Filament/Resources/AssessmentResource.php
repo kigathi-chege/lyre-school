@@ -9,7 +9,7 @@ use Filament\Schemas\Schema;
 use Filament\Resources\Resource;
 use Filament\Tables;
 use Filament\Tables\Table;
-use FilamentTiptapEditor\TiptapEditor;
+use Filament\Forms\Components\RichEditor;
 use Illuminate\Support\Facades\Auth;
 use Lyre\Facet\Filament\RelationManagers\FacetValuesRelationManager;
 use UnitEnum;
@@ -43,7 +43,7 @@ class AssessmentResource extends Resource
                     ->searchable()
                     ->multiple()
                     ->columnSpanFull(),
-                TiptapEditor::make('description')
+                RichEditor::make('description')
                     ->columnSpanFull(),
                 Forms\Components\Select::make('categories')
                     ->label('Categories')
